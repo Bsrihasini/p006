@@ -3,12 +3,12 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://Bsrihasini.github.io/p006",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "homepage": "https://Bsrihasini.github.io/p006",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
